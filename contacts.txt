@@ -1,0 +1,4 @@
+Alisa;898739028898;alisa@gmal.com
+Eva;123456789000;eva@gmail.com
+Artem;299478638629;artem@gmail.com
+Vlad;5674839204876;vlad@gmal.com
